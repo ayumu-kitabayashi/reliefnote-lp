@@ -23,6 +23,7 @@
 - [親の銀行口座は凍結される？凍結前にやるべきことと引き出し方](https://reliefnote.jp/blog/ginkou-kouza-touketsu.html): 親が亡くなると銀行口座はすぐ凍結される？
 
 ## 相続
+- [親の家の太陽光発電を相続したら？名義変更の手続きと売電収入の注意点](https://reliefnote.jp/blog/taiyoukou-hatsuden-souzoku-meigi-henkou.html): 親が亡くなり実家の太陽光発電を相続した場合、名義変更はどうすればいい？
 - [相続人申告登記とは？相続登記の期限に間に合わないときの手続き・必要書類・注意点](https://reliefnote.jp/blog/souzokunin-shinkoku-touki.html): 遺産分割がまとまらず相続登記の期限に間に合わないときはどうすればいい？
 - [親の不動産を漏れなく調べる「所有不動産記録証明制度」とは？請求方法と注意点](https://reliefnote.jp/blog/shoyuu-fudousan-kiroku-shoumei.html): 亡くなった親が持っていた不動産を全国まとめて調べる方法はありますか？
 - [共有名義の不動産を相続したらどうする？持分確認から名義変更までの流れ](https://reliefnote.jp/blog/kyouyu-meigi-fudousan-souzoku.html): 親と共有名義になっていた家を相続したらどうすればいい？

@@ -5,7 +5,14 @@
     <link>https://reliefnote.jp/blog/</link>
     <description>親の終活・相続・亡くなったあとの手続きを、子・孫世代にわかりやすく。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <item>
+      <title>親の家の太陽光発電を相続したら？名義変更の手続きと売電収入の注意点</title>
+      <link>https://reliefnote.jp/blog/taiyoukou-hatsuden-souzoku-meigi-henkou.html</link>
+      <guid isPermaLink="true">https://reliefnote.jp/blog/taiyoukou-hatsuden-souzoku-meigi-henkou.html</guid>
+      <description>親が亡くなり実家の太陽光発電を相続した場合、名義変更はどうすればいい？</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>相続人申告登記とは？相続登記の期限に間に合わないときの手続き・必要書類・注意点</title>
       <link>https://reliefnote.jp/blog/souzokunin-shinkoku-touki.html</link>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://reliefnote.jp/blog/fukushi-kiki-rental-henkyaku.html</guid>
       <description>親が亡くなったら介護ベッドや酸素濃縮器のレンタル品はどう返却すればいい？</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>地域包括支援センターとは?相談内容・使い方をわかりやすく解説</title>
-      <link>https://reliefnote.jp/blog/chiiki-houkatsu-shien-center-tsukaikata.html</link>
-      <guid isPermaLink="true">https://reliefnote.jp/blog/chiiki-houkatsu-shien-center-tsukaikata.html</guid>
-      <description>地域包括支援センター とは 何をしてくれる 相談</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
