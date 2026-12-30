@@ -5,7 +5,14 @@
     <link>https://reliefnote.jp/blog/</link>
     <description>親の終活・相続・亡くなったあとの手続きを、子・孫世代にわかりやすく。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <item>
+      <title>実家が未登記建物だった場合の相続手続き｜確認方法・名義変更・登記の進め方</title>
+      <link>https://reliefnote.jp/blog/mitouki-kaoku-souzoku.html</link>
+      <guid isPermaLink="true">https://reliefnote.jp/blog/mitouki-kaoku-souzoku.html</guid>
+      <description>親の家が未登記だったら相続手続きはどうすればいい？</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>配偶者と死別したら受けられる寡婦控除・ひとり親控除とは？条件と申告方法</title>
       <link>https://reliefnote.jp/blog/shibetsu-kafu-hitorioya-koujo.html</link>
@@ -208,13 +215,6 @@
       <guid isPermaLink="true">https://reliefnote.jp/blog/kaigo-hoken-shikaku-soushitsu.html</guid>
       <description>親が亡くなったら介護保険証はどうすればいい?</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>県民共済・全労済（こくみん共済）の死亡共済金請求手続きガイド</title>
-      <link>https://reliefnote.jp/blog/kenmin-kyousai-shibou-kyuufu.html</link>
-      <guid isPermaLink="true">https://reliefnote.jp/blog/kenmin-kyousai-shibou-kyuufu.html</guid>
-      <description>親が加入していた県民共済や全労済の死亡共済金はどうやって請求すればいいですか？</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
